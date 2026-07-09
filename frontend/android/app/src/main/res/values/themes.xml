@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Splash theme for Android 12+ -->
+    <style name="Theme.App.Splash" parent="Theme.SplashScreen">
+
+        <!-- Solid brand background -->
+        <item name="windowSplashScreenBackground">#2563EB</item>
+
+        <!-- Centered PrepIQ logo -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash</item>
+
+        <!--
+            Removed because this attribute is not supported
+            with the current Android SDK / SplashScreen library.
+
+            <item name="windowSplashScreenAnimatedIconScaleType">
+                centerCrop
+            </item>
+        -->
+
+        <!-- Theme to apply after splash -->
+        <item name="postSplashScreenTheme">@style/AppTheme.NoActionBar</item>
+
+    </style>
+
+</resources>

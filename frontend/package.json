@@ -1,0 +1,45 @@
+{
+  "name": "prepiq-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node ./node_modules/typescript/bin/tsc && node ./node_modules/vite/bin/vite.js build",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.2",
+    "@capacitor/cli": "^7.0.2",
+    "@capacitor/core": "^7.6.7",
+    "@capacitor/splash-screen": "^7.0.2",
+    "@capacitor/app": "^7.0.2",
+    "@capacitor/dialog": "^7.0.2",
+    "@capacitor/status-bar": "^7.0.2",
+    "@capacitor/network": "^7.0.2",
+    "@capacitor/keyboard": "^7.0.2",
+    "@tanstack/react-query": "^5.28.9",
+    "axios": "^1.6.8",
+    "clsx": "^2.1.0",
+    "framer-motion": "^11.0.24",
+    "lucide-react": "^0.363.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.22.3",
+    "recharts": "^2.12.3",
+    "tailwind-merge": "^2.2.2",
+    "zustand": "^4.5.2",
+    "react-hot-toast": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0-rc-0",
+    "@types/react-dom": "^19.0.0-rc-0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5.2.2",
+    "vite": "^5.2.0"
+  }
+}
